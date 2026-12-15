@@ -13,8 +13,10 @@
 
 <br>
 
-<img alt="WordPress, PHP, React, TypeScript, JavaScript, Tailwind, Astro, Node.js, Vite, Rust, Linux" src="https://skillicons.dev/icons?i=wordpress,php,react,ts,js,tailwind,astro,nodejs,vite,rust,linux" height="36" />
+<img alt="WordPress, PHP, React, TypeScript, JavaScript, Tailwind, Astro, Node.js, Vite, Rust, Linux" src="https://skillicons.dev/icons?i=wordpress,php,react,ts,js,tailwind,astro,nodejs,vite,rust,linux" height="36" /> <img alt="Shopify" src="assets/shopify.svg" height="36" />
 
 <br>
+
+Available for freelance work. [Get in touch](https://eduardobojer.com/).
 
 [eduardobojer.com](https://eduardobojer.com/) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/eduardo-bojer) &nbsp;&nbsp; [ediboieru@gmail.com](mailto:ediboieru@gmail.com)
