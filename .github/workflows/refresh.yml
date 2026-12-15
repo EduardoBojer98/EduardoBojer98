@@ -14,10 +14,17 @@ jobs:
       - run: python scripts/build_svgs.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake-light.svg?palette=github-light&color_snake=#1a7f37
+            assets/snake-dark.svg?palette=github-dark&color_snake=#3fb950
       - name: Commit if changed
         run: |
-          git diff --quiet assets && exit 0
+          git add assets
+          git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "chore: refresh project info"
+          git commit -m "chore: refresh project info and snake"
           git push

@@ -20,3 +20,10 @@
 Available for freelance work. [Get in touch](https://eduardobojer.com/).
 
 [eduardobojer.com](https://eduardobojer.com/) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/eduardo-bojer) &nbsp;&nbsp; [ediboieru@gmail.com](mailto:ediboieru@gmail.com)
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
+  <img alt="A snake eating my GitHub contribution graph" src="assets/snake-light.svg" width="100%">
+</picture>
