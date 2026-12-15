@@ -5,6 +5,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg"><img alt="Projects" src="assets/projects-light.svg" width="100%"></picture>
 
+<a href="https://github.com/EduardoBojer98/hyprism"><img alt="hyprism desktop with the Lumen dark theme and the launcher open" src="https://raw.githubusercontent.com/EduardoBojer98/hyprism/HEAD/docs/screenshots/themes/lumen-dark.webp" width="49%"></a>
+<a href="https://github.com/EduardoBojer98/sitecourier"><img alt="sitecourier migration wizard inside WordPress admin" src="https://raw.githubusercontent.com/EduardoBojer98/sitecourier/HEAD/.wordpress-org/screenshot-2.png" width="49%"></a>
+
 <a href="https://github.com/EduardoBojer98/sitecourier"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-sitecourier-dark.svg"><img alt="sitecourier: self-hosted WordPress migrations and backups" src="assets/project-sitecourier-light.svg" width="100%"></picture></a>
 
 <a href="https://github.com/EduardoBojer98/claude-code-toolkit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-claude-code-toolkit-dark.svg"><img alt="claude-code-toolkit: Claude Code setup for web devs" src="assets/project-claude-code-toolkit-light.svg" width="100%"></picture></a>
