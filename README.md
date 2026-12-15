@@ -32,4 +32,4 @@ I build fast, accessible websites and the tooling around them: custom WordPress 
 
 ### `➜ ~ contact`
 
-[LinkedIn](https://www.linkedin.com/in/CHANGE-ME) · [Website](https://CHANGE-ME) · [Email](mailto:CHANGE-ME)
+[LinkedIn](https://www.linkedin.com/in/eduardo-bojer) · [Website](https://eduardobojer.com/) · [Email](mailto:ediboieru@gmail.com)
