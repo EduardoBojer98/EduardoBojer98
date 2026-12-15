@@ -1,5 +1,5 @@
 """Render 1280x640 GitHub social preview PNGs in the profile's style.
-Run: python social-previews/build.py   (from the repo root; needs rsvg-convert and JetBrains Mono)
+Run: python scripts/build_social_previews.py   (needs rsvg-convert and JetBrains Mono)
 Upload each PNG in the repo's Settings > General > Social preview.
 """
 import subprocess
@@ -7,7 +7,7 @@ from pathlib import Path
 from textwrap import wrap
 from xml.sax.saxutils import escape
 
-OUT = Path(__file__).resolve().parent
+OUT = Path(__file__).resolve().parent.parent / "social-previews"
 BG, LINE, TEXT, DIM, ACC = "#0d1117", "#30363d", "#e6edf3", "#9da7b3", "#3fb950"
 FONT = "JetBrainsMono Nerd Font Mono, Noto Sans Mono, monospace"
 WRAP = 58  # chars per description line at 32px
