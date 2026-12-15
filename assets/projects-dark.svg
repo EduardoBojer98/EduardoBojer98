@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="50" viewBox="0 0 1200 50" role="img" aria-label="Projects">
+  <style>text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-weight: 400; } .text { fill: #e6edf3; } .dim { fill: #8b949e; } .acc { fill: #3fb950; }</style>
+  <text class="dim" x="0" y="34" font-size="20"><tspan class="acc">~ $</tspan> ls projects/</text>
+</svg>

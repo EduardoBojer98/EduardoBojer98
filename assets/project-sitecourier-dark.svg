@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-label="sitecourier: Self-hosted WordPress migrations and backups. Push, pull, clone, roll back.">
+  <style>text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-weight: 400; } .text { fill: #e6edf3; } .dim { fill: #8b949e; } .acc { fill: #3fb950; }</style>
+  <line x1="0" y1="1" x2="1200" y2="1" stroke="#30363d" stroke-width="2"/>
+  <text class="text" x="0" y="48" font-size="26">sitecourier</text>
+  <text class="acc" x="1200" y="48" font-size="20" text-anchor="end">PHP</text>
+  <text class="dim" x="0" y="88" font-size="22">Self-hosted WordPress migrations and backups. Push, pull, clone, roll back.</text>
+</svg>
