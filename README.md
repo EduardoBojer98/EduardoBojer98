@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Eduardo Bojer, full-stack web developer: WordPress, Shopify, React, TypeScript, PHP." src="assets/header-light.svg" width="100%">
+  <img alt="Eduardo Bojer, full-stack web developer. Web: WordPress, Shopify, React, TypeScript, PHP. AI: Claude Code, AI agents, MCP, Ollama." src="assets/header-light.svg" width="100%">
 </picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg"><img alt="Projects" src="assets/projects-light.svg" width="100%"></picture>

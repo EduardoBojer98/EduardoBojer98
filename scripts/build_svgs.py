@@ -16,12 +16,17 @@ OWNER = "EduardoBojer98"
 
 THEMES = {
     "dark": dict(line="#30363d", text="#e6edf3", dim="#9da7b3", accent="#3fb950",
-                 tech=["#58a6ff", "#3fb950", "#39c5cf", "#bc8cff", "#ffa657"]),
+                 web=["#58a6ff", "#3fb950", "#39c5cf", "#bc8cff", "#ffa657"],
+                 ai=["#ff7b72", "#f778ba", "#d29922", "#a5d6ff"]),
     "light": dict(line="#d0d7de", text="#1f2328", dim="#4f5862", accent="#1a7f37",
-                  tech=["#0969da", "#1a7f37", "#1b7c83", "#8250df", "#bc4c00"]),
+                  web=["#0969da", "#1a7f37", "#1b7c83", "#8250df", "#bc4c00"],
+                  ai=["#cf222e", "#bf3989", "#9a6700", "#0550ae"]),
 }
 MONO = 'ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace'
-TECH = ["WordPress", "Shopify", "React", "TypeScript", "PHP"]
+TECH = {
+    "web": ["WordPress", "Shopify", "React", "TypeScript", "PHP"],
+    "ai": ["Claude Code", "AI agents", "MCP", "Ollama"],
+}
 
 PROJECTS = [
     ("sitecourier", "PHP", "Self-hosted WordPress migrations and backups. Push, pull, clone, roll back."),
@@ -98,14 +103,20 @@ def svg(t, h, title, body):
 
 def header(t):
     prompt, done = typed("whoami", 0.2)
-    # Each tech name in its own colour, fading in one after another.
-    tech = "".join(
-        f'<tspan class="in" dx="{0 if i == 0 else 30}" fill="{t["tech"][i]}" style="--s:{done + 0.7 + i * 0.12:.2f}s">{name}</tspan>'
-        for i, name in enumerate(TECH))
-    return svg(t, 230, "Eduardo Bojer, full-stack web developer: " + ", ".join(TECH), f"""  <text class="dim" x="0" y="36" font-size="20">{prompt}</text>
+    # One row per group: a dim label, then each name in its own colour, fading in one after another.
+    rows, delay = [], done + 0.7
+    for r, (group, names) in enumerate(TECH.items()):
+        spans = "".join(
+            f'<tspan class="in" dx="{0 if i == 0 else 30}" fill="{t[group][i]}" style="--s:{delay + i * 0.12:.2f}s">{escape(n)}</tspan>'
+            for i, n in enumerate(names))
+        y = 206 + r * 40
+        rows.append(f'  <text class="dim" x="0" y="{y}" font-size="20">{group}</text>\n  <text x="70" y="{y}" font-size="24">{spans}</text>')
+        delay += len(names) * 0.12
+    title = "Eduardo Bojer, full-stack web developer. " + ". ".join(f"{g}: {', '.join(n)}" for g, n in TECH.items())
+    return svg(t, 270, title, f"""  <text class="dim" x="0" y="36" font-size="20">{prompt}</text>
   <text class="text in" x="0" y="104" font-size="52" letter-spacing="-1" style="--s:{done + 0.1:.2f}s">Eduardo Bojer<tspan class="acc cursor">_</tspan></text>
   <text class="text in" x="0" y="158" font-size="26" style="--s:{done + 0.4:.2f}s">Full-stack web developer</text>
-  <text x="0" y="206" font-size="24">{tech}</text>""")
+{chr(10).join(rows)}""")
 
 
 def label(t):

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="Eduardo Bojer, full-stack web developer: WordPress, Shopify, React, TypeScript, PHP">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-label="Eduardo Bojer, full-stack web developer. web: WordPress, Shopify, React, TypeScript, PHP. ai: Claude Code, AI agents, MCP, Ollama">
   <style>
     text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-weight: 400; }
     .text { fill: #1f2328; } .dim { fill: #4f5862; } .acc { fill: #1a7f37; }
@@ -15,5 +15,8 @@
   <text class="dim" x="0" y="36" font-size="20"><tspan class="acc">~ $</tspan> <tspan class="k" style="--s:0.20s">w</tspan><tspan class="k" style="--s:0.27s">h</tspan><tspan class="k" style="--s:0.34s">o</tspan><tspan class="k" style="--s:0.41s">a</tspan><tspan class="k" style="--s:0.48s">m</tspan><tspan class="k" style="--s:0.55s">i</tspan></text>
   <text class="text in" x="0" y="104" font-size="52" letter-spacing="-1" style="--s:0.72s">Eduardo Bojer<tspan class="acc cursor">_</tspan></text>
   <text class="text in" x="0" y="158" font-size="26" style="--s:1.02s">Full-stack web developer</text>
-  <text x="0" y="206" font-size="24"><tspan class="in" dx="0" fill="#0969da" style="--s:1.32s">WordPress</tspan><tspan class="in" dx="30" fill="#1a7f37" style="--s:1.44s">Shopify</tspan><tspan class="in" dx="30" fill="#1b7c83" style="--s:1.56s">React</tspan><tspan class="in" dx="30" fill="#8250df" style="--s:1.68s">TypeScript</tspan><tspan class="in" dx="30" fill="#bc4c00" style="--s:1.80s">PHP</tspan></text>
+  <text class="dim" x="0" y="206" font-size="20">web</text>
+  <text x="70" y="206" font-size="24"><tspan class="in" dx="0" fill="#0969da" style="--s:1.32s">WordPress</tspan><tspan class="in" dx="30" fill="#1a7f37" style="--s:1.44s">Shopify</tspan><tspan class="in" dx="30" fill="#1b7c83" style="--s:1.56s">React</tspan><tspan class="in" dx="30" fill="#8250df" style="--s:1.68s">TypeScript</tspan><tspan class="in" dx="30" fill="#bc4c00" style="--s:1.80s">PHP</tspan></text>
+  <text class="dim" x="0" y="246" font-size="20">ai</text>
+  <text x="70" y="246" font-size="24"><tspan class="in" dx="0" fill="#cf222e" style="--s:1.92s">Claude Code</tspan><tspan class="in" dx="30" fill="#bf3989" style="--s:2.04s">AI agents</tspan><tspan class="in" dx="30" fill="#9a6700" style="--s:2.16s">MCP</tspan><tspan class="in" dx="30" fill="#0550ae" style="--s:2.28s">Ollama</tspan></text>
 </svg>
