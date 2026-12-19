@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="146" viewBox="0 0 1200 146" role="img" aria-label="hyprism: Hyprland + Quickshell desktop for Arch, CachyOS and Fedora. One-command install. v1.1.0, updated yesterday">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="146" viewBox="0 0 1200 146" role="img" aria-label="hyprism: Hyprland + Quickshell desktop for Arch, CachyOS and Fedora. One-command install. v1.1.0, updated 2 days ago">
   <style>
     text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-weight: 400; }
     .text { fill: #1f2328; } .dim { fill: #4f5862; } .acc { fill: #1a7f37; }
@@ -16,5 +16,5 @@
   <text class="text in" x="0" y="48" font-size="26" style="--s:1.40s">hyprism</text>
   <text class="acc in" x="1200" y="48" font-size="20" text-anchor="end" style="--s:1.50s">QML</text>
   <text class="dim in" x="0" y="88" font-size="22" style="--s:1.55s">Hyprland + Quickshell desktop for Arch, CachyOS and Fedora. One-command install.</text>
-  <text class="dim in" x="0" y="124" font-size="18" style="--s:1.65s"><tspan class="acc">#</tspan> v1.1.0, updated yesterday</text>
+  <text class="dim in" x="0" y="124" font-size="18" style="--s:1.65s"><tspan class="acc">#</tspan> v1.1.0, updated 2 days ago</text>
 </svg>
